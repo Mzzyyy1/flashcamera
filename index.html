@@ -244,11 +244,11 @@
       <dt>适用平台</dt>
       <dd>iOS</dd>
       <dt>政策版本</dt>
-      <dd>1.0</dd>
+      <dd>1.1</dd>
       <dt>生效日期</dt>
       <dd>2026 年 11 月 2 日</dd>
       <dt>更新日期</dt>
-      <dd>2026 年 11 月 2 日</dd>
+      <dd>2026 年 12 月 4 日</dd>
     </dl>
   </div>
 
@@ -303,6 +303,12 @@
             <td>否</td>
           </tr>
           <tr>
+            <td>人脸检测与效果叠加</td>
+            <td>人脸区域等为叠加效果而在本机临时检测的信息</td>
+            <td>在本机为照片或视频叠加“被闪”等视觉效果</td>
+            <td>否</td>
+          </tr>
+          <tr>
             <td>偏好设置</td>
             <td>音效、闪光灯、按键等设置</td>
             <td>记住您的使用偏好</td>
@@ -319,22 +325,34 @@
     <p>上述处理均以向您提供本应用功能为目的，并基于您的同意或为履行本应用功能所必需。</p>
   </section>
 
+  <section id="face-data">
+    <h2>四、面部数据 / Face Data</h2>
+    <p>本应用可能会在设备本地检测画面中的人脸，以便为照片或视频叠加“被闪”等视觉效果。该等面部数据仅用于在本机完成效果处理，不用于身份识别或身份验证。</p>
+    <p>本应用不会将面部数据上传至开发者或任何第三方的服务器，也不会与任何第三方共享面部数据。人脸检测与效果处理均在您的设备本地完成。用于叠加效果的人脸检测结果仅在处理过程中临时使用，效果生成后即行丢弃，开发者不会在自有或第三方服务器上单独存储面部数据或面容模板。</p>
+    <p>如您选择保存照片或视频，带有效果的媒体仅保存在您设备的系统相册中，由您自行管理或删除。该等已保存的照片或视频不属于开发者收集的面部模板或生物识别标识。</p>
+    <p class="muted" lang="en">English</p>
+    <p lang="en">The app may detect faces in the camera image or in captured photos and videos on your device, solely to apply the on-device “flashed” visual effect. This face data is used only to generate that effect on your device. It is not used to identify or authenticate you.</p>
+    <p lang="en">Face data is not uploaded to the developer or to any third party, and it is not shared with any third party. Face detection and effect processing take place entirely on your device. Face-detection results used to apply the effect are used temporarily during processing and are discarded when the effect has been generated. The developer does not store face data or face templates on the developer’s or any third-party servers.</p>
+    <p lang="en">If you choose to save a photo or video, the resulting media is stored only in your device’s Photos library, and you can manage or delete it yourself. Saved photos or videos are not face templates or biometric identifiers collected by the developer.</p>
+  </section>
+
   <section id="not-collected">
-    <h2>四、我们不会收集的信息</h2>
+    <h2>五、我们不会收集的信息</h2>
     <p>本应用不收集、不请求、不存储以下信息：</p>
     <ul>
       <li>姓名、手机号码、电子邮箱、通讯地址、身份证件号码；</li>
       <li>地理位置、通讯录、相册列表；</li>
       <li>设备唯一标识符、广告标识符；</li>
-      <li>生物识别信息；</li>
+      <li>生物识别信息（指用于身份识别的生物识别标识，如面容 ID（Face ID）模板）；</li>
       <li>使用行为数据。</li>
     </ul>
+    <p>本应用不收集用于身份识别的生物识别标识（如面容 ID（Face ID）模板）。为视觉效果而在本机进行的人脸检测，见“面部数据 / Face Data”一节；该等处理不用于身份识别，也不会由开发者上传或留存。</p>
     <p>本应用不设账号体系，不要求您注册、登录或提供任何身份信息。</p>
     <p>除您主动通过 Apple 系统向开发者提供的诊断信息外，我们不会自行收集任何日志或统计信息。</p>
   </section>
 
   <section id="third-parties">
-    <h2>五、第三方服务与信息共享</h2>
+    <h2>六、第三方服务与信息共享</h2>
     <p>本应用不集成广告、统计、分析、推送或社交类第三方 SDK。</p>
     <p>本应用仅使用 Apple 提供的系统框架，以实现拍摄、照片保存、效果处理和可选的外接设备连接。</p>
     <p>我们不会向任何第三方出售、出租、共享或转让您的个人信息。</p>
@@ -342,15 +360,16 @@
   </section>
 
   <section id="storage">
-    <h2>六、信息存储与保留</h2>
+    <h2>七、信息存储与保留</h2>
     <p>本应用不设服务器，不会将您的照片、设置或其他信息上传至我们或任何第三方的服务器。</p>
     <p>照片保存在您的系统相册，由您自行管理和删除。</p>
     <p>设置信息保存在本机；卸载本应用后删除。</p>
+    <p>面部数据的处理与保留，见“面部数据 / Face Data”一节。</p>
     <p>本应用不会将您的信息传输至中华人民共和国境外。</p>
   </section>
 
   <section id="permissions">
-    <h2>七、权限说明与撤回</h2>
+    <h2>八、权限说明与撤回</h2>
     <div class="table-wrap">
       <table>
         <thead>
@@ -387,14 +406,14 @@
   </section>
 
   <section id="minors">
-    <h2>八、未成年人保护</h2>
+    <h2>九、未成年人保护</h2>
     <p>本应用为摄影类工具，适合所有年龄段用户使用，不设年龄门槛。</p>
     <p>我们不会主动收集任何用户的个人信息，也不会针对未成年人进行个性化推荐、广告投放或信息收集。</p>
     <p>如您是未成年人的监护人，对本应用的信息处理有疑问，可通过本政策所列方式联系我们。</p>
   </section>
 
   <section id="rights">
-    <h2>九、您的权利</h2>
+    <h2>十、您的权利</h2>
     <p>您依法享有以下权利：</p>
     <ul>
       <li>在系统相册中访问、更正或删除您的照片；</li>
@@ -406,19 +425,19 @@
   </section>
 
   <section id="security">
-    <h2>十、信息安全</h2>
+    <h2>十一、信息安全</h2>
     <p>本应用不连接互联网、不上传照片，相关处理均在本机完成，以降低信息泄露风险。</p>
     <p>请您妥善保管设备锁屏密码，并注意系统相册的访问权限。</p>
   </section>
 
   <section id="changes">
-    <h2>十一、政策更新</h2>
+    <h2>十二、政策更新</h2>
     <p>我们可能适时修订本政策。修订后，我们会在本应用内更新本页内容及“更新日期”。</p>
     <p>如修订涉及您的重要权利，我们将通过显著方式提示您。</p>
   </section>
 
   <section id="contact">
-    <h2>十二、联系我们</h2>
+    <h2>十三、联系我们</h2>
     <div class="contact">
       <p><strong>开发者：</strong>闪光相机（个人开发者）</p>
       <p><strong>电子邮箱：</strong><a href="mailto:mzzyyy1@163.com">mzzyyy1@163.com</a></p>
